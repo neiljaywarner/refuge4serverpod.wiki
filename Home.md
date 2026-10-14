@@ -5,7 +5,7 @@
 [![Serverpod 4.0.4](https://img.shields.io/badge/Serverpod-4.0.4-blueviolet)](https://serverpod.dev)
 [![Serverpod Cloud](https://img.shields.io/badge/Serverpod%20Cloud-Active-brightgreen)](https://refuge4serverpod.serverpod.space/)
 [![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL-16-336791?logo=postgresql)](https://www.postgresql.org)
-[![Tests Passing](https://img.shields.io/badge/Tests-20%2F20%20Passing-success)](https://github.com/neiljaywarner/refuge4serverpod/tree/main/test)
+[![Tests Passing](https://img.shields.io/badge/Tests-26%2F26%20Passing-success)](https://github.com/neiljaywarner/refuge4serverpod/tree/main/test)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-refuge4serverpodhackathon.web.app-brightgreen)](https://refuge4serverpodhackathon.web.app)
 
 > **"I praise you because I am fearfully and wonderfully made; your works are wonderful, I know that full well."**  
@@ -27,7 +27,7 @@ Please select the portal that best fits your role:
 
 | Portal | Target Audience | Key Contents |
 | :--- | :--- | :--- |
-| **[🏆 Hackathon Judges Portal](Hackathon-Judges-Portal)** | Serverpod Hackathon Evaluators | Rubric breakdown (100%), live Serverpod Cloud endpoints, `.spy.yaml` protocols, PostgreSQL schema, 20/20 test results. |
+| **[🏆 Hackathon Judges Portal](Hackathon-Judges-Portal)** | Serverpod Hackathon Evaluators | Rubric breakdown (100%), live Serverpod Cloud endpoints, `.spy.yaml` protocols, PostgreSQL schema, Talker in-app logs, 26/26 test results. |
 | **[💼 Resume & Engineering Showcase](Resume-and-Engineering-Showcase)** | Hiring Managers, Recruiters & Technical Peers | Full-stack Dart architectural leadership, 96% cost reduction case study, dual-hardware mobile automation, technical portfolio overview. |
 | **[🧩 Belong Community Guide](Belong-Community-Guide)** | Autistic Believers, Pastors, Caregivers & Allies | Community anchor, Psalm 139:14 mission, 5 fellowship spaces, special interest badging, autism & faith memes, 4 sensory modes. |
 | **[🧪 QA & Beta Testing Guide](QA-and-Beta-Testing-Guide)** | QA Testers, UAT Evaluators & Early Beta Users | Web & Android APK installation, persona test matrices, offline fallback verification, bug report templates. |
@@ -40,8 +40,8 @@ Please select the portal that best fits your role:
 * ☁️ **Serverpod Cloud API Endpoint**: [https://refuge4serverpod.api.serverpod.space/](https://refuge4serverpod.api.serverpod.space/)
 * 🖥️ **Serverpod Cloud Web Landing**: [https://refuge4serverpod.serverpod.space/](https://refuge4serverpod.serverpod.space/)
 * 📊 **Serverpod Insights**: [https://refuge4serverpod.insights.serverpod.space/](https://refuge4serverpod.insights.serverpod.space/)
-* 📦 **GitHub Release v0.1.0 (APK & Demos)**: [v0.1.0 Release](https://github.com/neiljaywarner/refuge4serverpod/releases/tag/v0.1.0)
-* 📱 **Dual Pixel 9a Cloud Demos**: [Pixel Left Demo](https://github.com/neiljaywarner/refuge4serverpod/releases/download/v0.1.0/sanctuary_pixel_left_scloud.mp4) • [Pixel Right Demo](https://github.com/neiljaywarner/refuge4serverpod/releases/download/v0.1.0/sanctuary_pixel_right_scloud.mp4)
+* 📦 **GitHub Release v0.2.0 (APK & Staggered Dual Demos)**: [v0.2.0 Release](https://github.com/neiljaywarner/refuge4serverpod/releases/tag/v0.2.0)
+* 📱 **Dual Pixel 9a Staggered Cellular Demos**: [Pixel Left Demo](https://github.com/neiljaywarner/refuge4serverpod/releases/download/v0.2.0/sanctuary_pixel_left_staggered.mp4) • [Pixel Right Demo](https://github.com/neiljaywarner/refuge4serverpod/releases/download/v0.2.0/sanctuary_pixel_right_staggered.mp4)
 
 ---
 
